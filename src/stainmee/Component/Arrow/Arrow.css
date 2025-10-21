@@ -1,0 +1,43 @@
+/* Container for the circular “up arrow” button */
+.BackToTop {
+  z-index: 10;
+  position: fixed;      /* Sticks to one corner of the viewport */
+  bottom: 55px;         /* Adjust as needed */
+  right: 24px;          /* Adjust as needed */
+  width: 3.33vw;        /* Diameter of the circle */
+  height: 3.33vw;       /* Diameter of the circle */
+  background-color: lightgray;
+  border-radius: 50%;   /* Makes it a perfect circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  font-size: 1.5rem;    /* relative to viewport for scalability */
+  color: #000000;
+  cursor: pointer;      /* pointer cursor for better UX */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.BackToTop:hover {
+  background-color: rgb(231, 231, 231);
+  color: rgb(0, 0, 0);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .BackToTop {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .BackToTop {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+    bottom: 40px; /* slight vertical adjustment for smaller viewports */
+    right: 16px;  /* slight horizontal adjustment */
+  }
+}

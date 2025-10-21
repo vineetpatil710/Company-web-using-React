@@ -1,0 +1,40 @@
+.Our_Work {
+  text-align: center;
+}
+
+.BoxesContainer {
+  margin: 1vw;
+  display: flex;
+  flex-wrap: wrap; /* allow boxes to wrap on small screens */
+  justify-content: space-between;
+  gap: 1vw; /* consistent spacing */
+  margin-top: 1vw;
+}
+
+.Box {
+  flex: 1 1 30%; /* allow flexibility while reserving about 30% width for each box */
+  padding: 1vw;
+  background-color: lightgray;
+  border-radius: 1vw;
+  padding-bottom: auto;
+  margin-bottom: auto;
+  box-sizing: border-box; /* ensure padding doesn’t break the width */
+}
+
+/* Tablet view adjustments */
+@media (max-width: 768px) {
+  .Box {
+    flex: 1 1 45%; /* two boxes per row */
+  }
+}
+
+/* Mobile view adjustments */
+@media (max-width: 480px) {
+  .BoxesContainer {
+    flex-direction: column; /* stack boxes vertically */
+  }
+
+  .Box {
+    flex: 1 1 100%; /* full-width boxes */
+  }
+}

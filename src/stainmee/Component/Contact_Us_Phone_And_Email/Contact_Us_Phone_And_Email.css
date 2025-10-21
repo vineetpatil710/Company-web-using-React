@@ -1,0 +1,53 @@
+.container {
+
+  justify-content: center;
+  /* centers horizontally */
+  margin-top: 0;
+
+}
+
+.ContactUs {
+  background: white;
+  padding: 2vw;
+  border-radius: 1vw;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.OurMission_TITLE {
+  margin-top: 4vw;
+  /* default for large screens */
+}
+
+/* Medium screens (e.g., tablets) */
+@media (max-width: 768px) {
+  .OurMission_TITLE {
+    margin-top: 6vw;
+  }
+}
+
+/* Small screens (e.g., smartphones) */
+@media (max-width: 480px) {
+  .OurMission_TITLE {
+    margin-top: 8vw;
+  }
+}
+
+
+.ContactUs,
+.PhoneAndEmail {
+  align-items: center;
+  padding: 1vw;
+  height: auto;
+  background: lightgray;
+  border-radius: 1vw;
+}
+
+.PhoneAndEmail {
+  align-self: flex-start;
+  /* slightly up */
+}
+
+.ContactUs {
+  align-self: flex-end;
+}

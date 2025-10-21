@@ -1,0 +1,112 @@
+.carousel-container {
+  width: 100%;
+  height: 60vh; /* default for larger screens */
+  overflow: hidden;
+  position: relative;
+}
+
+/* Medium screens (e.g., tablets) */
+@media (max-width: 768px) {
+  .carousel-container {
+    height: 50vh;
+  }
+}
+
+/* Small screens (e.g., smartphones) */
+@media (max-width: 480px) {
+  .carousel-container {
+    height: 40vh;
+  }
+}
+
+.AboutImage{
+  max-width: 100%;
+}
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 30vw;
+  transition: opacity 1s ease;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slide-text {
+  position: absolute;
+  top: 100px;
+  color: #ff0000;
+  font-size: 2rem;
+  font-weight: bold;
+  z-index: 10;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Arrow Buttons */
+.arrow-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  font-size: 2rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.arrow-button.left {
+  left: 20px;
+}
+
+.arrow-button.right {
+  right: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .slide-text {
+    top: 60px;
+    font-size: 1.5rem;
+    padding: 10px;
+  }
+
+  .arrow-button {
+    width: 30px;
+    height: 30px;
+    font-size: 1.5rem;
+  }
+
+  .slide {
+    height: 50vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-text {
+    top: 40px;
+    font-size: 1.2rem;
+    padding: 5px;
+  }
+
+  .arrow-button {
+    width: 25px;
+    height: 25px;
+    font-size: 1rem;
+  }
+
+  .slide {
+    height: 60vw;
+  }
+}

@@ -1,0 +1,27 @@
+.our-mission-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.mission-boxes {
+
+  margin-top: 20px;
+}
+
+.CoreValue {
+background-color: #e0e0e0;
+border-radius: 1vw;
+padding: 0.5vw;
+align-items: center;
+margin: 1vw;
+
+box-sizing: border-box;
+
+}
+
+
+
+.mission-box p {
+  margin-top: 10px;
+  font-size: 16px;
+}

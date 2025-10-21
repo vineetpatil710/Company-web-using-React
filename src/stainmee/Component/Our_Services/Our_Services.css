@@ -1,0 +1,51 @@
+.OurServices {
+  text-align: center;
+  margin: 2vw;
+}
+
+#OurServicesBody {
+  margin-top: 3vw;
+  margin-bottom: 3vw;
+}
+
+.OurServicesContainer {
+  display: flex;
+  flex-wrap: wrap; /* Wrap boxes on smaller screens */
+  top: 0;
+  justify-content: space-around;
+  align-items: flex-start;
+}
+
+.OurServicesContainer div {
+  text-align: center;
+  border-radius: 1vw;
+  padding: 1vw;
+  margin: 1vw;
+  width: 22vw;
+  height: auto;
+  background-color: lightgray;
+}
+
+.OurServicesContainer h2,
+.OurServicesContainer h4,
+.OurServicesContainer h5 {
+  padding: 0.5vw;
+}
+
+/* Tablet: Adjust box width */
+@media (max-width: 768px) {
+  .OurServicesContainer div {
+    width: 40vw;
+  }
+}
+
+/* Mobile: Full-width boxes */
+@media (max-width: 480px) {
+  .OurServicesContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .OurServicesContainer div {
+    width: 80vw;
+  }
+}

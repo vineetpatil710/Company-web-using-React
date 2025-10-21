@@ -1,0 +1,35 @@
+.why-choose-us-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.why-choose-us-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1vw;
+  margin-top: 1vw;
+}
+
+.choose-box {
+  background-color: #e0e0e0;
+  border-radius: 1vw;
+  width: 48%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.choose-box img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.choose-box h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.choose-box p {
+  margin-top: 5px;
+  font-size: 14px;
+}
